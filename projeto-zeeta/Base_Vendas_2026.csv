@@ -1,0 +1,201 @@
+Cidade;Canal de Venda;Status;Custo;Lucro;ID Venda;Data;Cliente;Produto;Categoria;Quantidade;Valor Unitário;Desconto;Valor Total;Vendedor;Estado;Forma de Pagamento
+Fortaleza;Loja;Pendente;1368000;342000;11;19/06/2026;Lucas;Porsche 911;Esportivo;2;950000;10%;1710000;Lucas;RJ;PIX
+Fortaleza;Site;Pendente;1368000;532000;12;29/07/2026;Rafael;Porsche 911;Esportivo;2;950000;0%;1900000;Patrícia;CE;PIX
+São Paulo;Loja;Pago;1080000;270000;13;30/07/2026;Rafael;BMW X5;SUV;2;750000;10%;1350000;Gustavo;RJ;Crédito
+São Paulo;Site;Pago;540000;210000;14;11/06/2026;Ana;BMW X5;SUV;1;750000;0%;750000;Patrícia;RJ;PIX
+Rio de Janeiro;Site;Pago;1368000;342000;15;30/07/2026;Maria;Porsche 911;Esportivo;2;950000;10%;1710000;Patrícia;CE;PIX
+São Paulo;WhatsApp;Pago;1080000;270000;16;13/05/2026;Rafael;BMW X5;SUV;2;750000;10%;1350000;Gustavo;RJ;PIX
+Fortaleza;Site;Pago;684000;218500;17;10/06/2026;Maria;Porsche 911;Esportivo;1;950000;5%;902500;Gustavo;RJ;Financiamento
+Rio de Janeiro;Loja;Pago;684000;171000;18;15/06/2026;Ana;Porsche 911;Esportivo;1;950000;10%;855000;Gustavo;RJ;Crédito
+Fortaleza;Loja;Pago;540000;135000;19;21/05/2026;João;BMW X5;SUV;1;750000;10%;675000;Lucas;CE;Financiamento
+Rio de Janeiro;Loja;Pendente;1180800;377200;20;19/07/2026;Carlos;Audi Q8;SUV;2;820000;5%;1558000;Lucas;SP;Crédito
+São Paulo;Site;Pendente;1080000;270000;21;31/05/2026;Carlos;BMW X5;SUV;2;750000;10%;1350000;Gustavo;RJ;Financiamento
+Rio de Janeiro;Site;Pago;684000;266000;22;20/07/2026;Lucas;Porsche 911;Esportivo;1;950000;0%;950000;Gustavo;RJ;Financiamento
+Rio de Janeiro;WhatsApp;Pendente;1080000;420000;23;18/05/2026;Carlos;BMW X5;SUV;2;750000;0%;1500000;Lucas;RJ;Financiamento
+Rio de Janeiro;Site;Pendente;540000;210000;24;28/06/2026;Rafael;BMW X5;SUV;1;750000;0%;750000;Lucas;RJ;Financiamento
+Fortaleza;WhatsApp;Pendente;1180800;377200;25;24/06/2026;Amanda;Audi Q8;SUV;2;820000;5%;1558000;Patrícia;SP;Financiamento
+Rio de Janeiro;Site;Pago;684000;218500;26;12/07/2026;João;Porsche 911;Esportivo;1;950000;5%;902500;Lucas;SP;Financiamento
+Rio de Janeiro;Site;Pendente;1368000;342000;27;25/07/2026;Lucas;Porsche 911;Esportivo;2;950000;10%;1710000;Gustavo;SP;Crédito
+São Paulo;WhatsApp;Pago;1368000;532000;28;13/06/2026;Lucas;Porsche 911;Esportivo;2;950000;0%;1900000;Patrícia;RJ;PIX
+São Paulo;WhatsApp;Pendente;1180800;459200;29;09/05/2026;Rafael;Audi Q8;SUV;2;820000;0%;1640000;Patrícia;CE;Crédito
+Fortaleza;WhatsApp;Pendente;540000;135000;30;31/05/2026;João;BMW X5;SUV;1;750000;10%;675000;Gustavo;CE;PIX
+São Paulo;Loja;Pendente;1368000;437000;31;21/07/2026;Carlos;Porsche 911;Esportivo;2;950000;5%;1805000;Patrícia;SP;PIX
+São Paulo;Site;Pendente;590400;188600;32;16/06/2026;Lucas;Audi Q8;SUV;1;820000;5%;779000;Gustavo;RJ;Financiamento
+Rio de Janeiro;Site;Pago;684000;171000;33;21/06/2026;Rafael;Porsche 911;Esportivo;1;950000;10%;855000;Gustavo;RJ;PIX
+Rio de Janeiro;Loja;Pago;684000;218500;34;30/07/2026;Carlos;Porsche 911;Esportivo;1;950000;5%;902500;Gustavo;CE;Crédito
+Fortaleza;WhatsApp;Pendente;1368000;437000;35;23/05/2026;João;Porsche 911;Esportivo;2;950000;5%;1805000;Lucas;CE;PIX
+Rio de Janeiro;Site;Pendente;1080000;420000;36;16/07/2026;Rafael;BMW X5;SUV;2;750000;0%;1500000;Patrícia;SP;Financiamento
+Fortaleza;WhatsApp;Pago;1080000;420000;37;08/06/2026;Maria;BMW X5;SUV;2;750000;0%;1500000;Lucas;SP;Financiamento
+Rio de Janeiro;Site;Pendente;1368000;532000;38;24/06/2026;João;Porsche 911;Esportivo;2;950000;0%;1900000;Lucas;SP;Financiamento
+São Paulo;WhatsApp;Pago;684000;218500;39;18/07/2026;Amanda;Porsche 911;Esportivo;1;950000;5%;902500;Lucas;SP;Crédito
+Fortaleza;Site;Pago;1080000;345000;40;22/07/2026;Amanda;BMW X5;SUV;2;750000;5%;1425000;Gustavo;SP;PIX
+São Paulo;WhatsApp;Pendente;1080000;420000;41;29/06/2026;Fernanda;BMW X5;SUV;2;750000;0%;1500000;Patrícia;RJ;Crédito
+Fortaleza;WhatsApp;Pago;684000;218500;42;17/05/2026;Carlos;Porsche 911;Esportivo;1;950000;5%;902500;Lucas;SP;Crédito
+São Paulo;Site;Pendente;590400;188600;43;14/05/2026;Fernanda;Audi Q8;SUV;1;820000;5%;779000;Gustavo;SP;Financiamento
+Rio de Janeiro;WhatsApp;Pago;1080000;420000;44;02/07/2026;Rafael;BMW X5;SUV;2;750000;0%;1500000;Lucas;SP;PIX
+Fortaleza;Loja;Pendente;1080000;270000;45;05/06/2026;Carlos;BMW X5;SUV;2;750000;10%;1350000;Patrícia;CE;Crédito
+São Paulo;Loja;Pendente;540000;172500;46;10/06/2026;Carlos;BMW X5;SUV;1;750000;5%;712500;Lucas;RJ;PIX
+Fortaleza;WhatsApp;Pendente;590400;147600;47;06/06/2026;Lucas;Audi Q8;SUV;1;820000;10%;738000;Gustavo;RJ;PIX
+Fortaleza;WhatsApp;Pendente;1180800;459200;48;27/07/2026;Ana;Audi Q8;SUV;2;820000;0%;1640000;Lucas;SP;PIX
+São Paulo;Site;Pendente;1080000;420000;49;29/06/2026;Carlos;BMW X5;SUV;2;750000;0%;1500000;Patrícia;RJ;PIX
+Rio de Janeiro;WhatsApp;Pago;590400;188600;50;23/07/2026;Maria;Audi Q8;SUV;1;820000;5%;779000;Patrícia;RJ;Crédito
+São Paulo;Loja;Pago;684000;218500;51;26/07/2026;Maria;Porsche 911;Esportivo;1;950000;5%;902500;Gustavo;CE;PIX
+Rio de Janeiro;WhatsApp;Pendente;1080000;345000;52;11/06/2026;Rafael;BMW X5;SUV;2;750000;5%;1425000;Lucas;SP;Crédito
+Rio de Janeiro;Site;Pago;1180800;377200;53;25/06/2026;Carlos;Audi Q8;SUV;2;820000;5%;1558000;Lucas;CE;PIX
+Rio de Janeiro;WhatsApp;Pendente;540000;172500;54;30/05/2026;Lucas;BMW X5;SUV;1;750000;5%;712500;Lucas;CE;PIX
+Rio de Janeiro;WhatsApp;Pago;1180800;295200;55;15/06/2026;Carlos;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;CE;Financiamento
+São Paulo;Site;Pendente;1080000;420000;56;26/06/2026;Amanda;BMW X5;SUV;2;750000;0%;1500000;Gustavo;CE;Crédito
+Fortaleza;Site;Pago;1368000;342000;57;27/06/2026;Rafael;Porsche 911;Esportivo;2;950000;10%;1710000;Patrícia;CE;Financiamento
+Fortaleza;WhatsApp;Pago;1368000;342000;58;04/07/2026;Carlos;Porsche 911;Esportivo;2;950000;10%;1710000;Lucas;RJ;PIX
+São Paulo;Loja;Pago;540000;135000;59;19/05/2026;Fernanda;BMW X5;SUV;1;750000;10%;675000;Gustavo;SP;PIX
+São Paulo;Loja;Pago;590400;229600;60;20/05/2026;Lucas;Audi Q8;SUV;1;820000;0%;820000;Patrícia;RJ;Financiamento
+São Paulo;Site;Pendente;540000;210000;61;26/05/2026;Maria;BMW X5;SUV;1;750000;0%;750000;Patrícia;RJ;PIX
+Fortaleza;Site;Pago;590400;229600;62;22/07/2026;João;Audi Q8;SUV;1;820000;0%;820000;Gustavo;RJ;PIX
+São Paulo;Loja;Pago;1180800;377200;63;26/05/2026;Ana;Audi Q8;SUV;2;820000;5%;1558000;Patrícia;RJ;PIX
+Rio de Janeiro;WhatsApp;Pago;1368000;437000;64;03/06/2026;Carlos;Porsche 911;Esportivo;2;950000;5%;1805000;Lucas;RJ;PIX
+Fortaleza;WhatsApp;Pago;1368000;532000;65;10/07/2026;João;Porsche 911;Esportivo;2;950000;0%;1900000;Lucas;SP;PIX
+Fortaleza;WhatsApp;Pago;1080000;270000;66;01/05/2026;Lucas;BMW X5;SUV;2;750000;10%;1350000;Lucas;CE;Financiamento
+São Paulo;Loja;Pago;1180800;295200;67;24/06/2026;Ana;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;RJ;PIX
+Rio de Janeiro;Loja;Pendente;684000;266000;68;07/06/2026;Fernanda;Porsche 911;Esportivo;1;950000;0%;950000;Patrícia;CE;PIX
+São Paulo;Loja;Pendente;684000;266000;69;10/05/2026;Lucas;Porsche 911;Esportivo;1;950000;0%;950000;Patrícia;SP;Financiamento
+Rio de Janeiro;Site;Pago;1180800;295200;70;13/05/2026;Fernanda;Audi Q8;SUV;2;820000;10%;1476000;Patrícia;CE;Financiamento
+São Paulo;Site;Pendente;590400;147600;71;28/05/2026;João;Audi Q8;SUV;1;820000;10%;738000;Lucas;SP;PIX
+Fortaleza;Loja;Pago;1080000;420000;72;28/06/2026;Amanda;BMW X5;SUV;2;750000;0%;1500000;Gustavo;CE;Financiamento
+São Paulo;WhatsApp;Pago;1368000;342000;73;01/07/2026;João;Porsche 911;Esportivo;2;950000;10%;1710000;Lucas;CE;Financiamento
+Rio de Janeiro;WhatsApp;Pendente;1180800;295200;74;25/05/2026;Ana;Audi Q8;SUV;2;820000;10%;1476000;Lucas;CE;Financiamento
+Rio de Janeiro;Site;Pago;1180800;377200;75;26/07/2026;Lucas;Audi Q8;SUV;2;820000;5%;1558000;Lucas;RJ;Crédito
+São Paulo;Loja;Pendente;1180800;295200;76;13/07/2026;Maria;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;RJ;Financiamento
+São Paulo;Site;Pendente;540000;172500;77;06/05/2026;Rafael;BMW X5;SUV;1;750000;5%;712500;Lucas;CE;Crédito
+Fortaleza;Site;Pendente;590400;147600;78;05/06/2026;Maria;Audi Q8;SUV;1;820000;10%;738000;Gustavo;SP;Crédito
+São Paulo;Site;Pago;590400;147600;79;21/06/2026;Fernanda;Audi Q8;SUV;1;820000;10%;738000;Patrícia;RJ;PIX
+São Paulo;WhatsApp;Pago;1080000;420000;80;22/07/2026;Lucas;BMW X5;SUV;2;750000;0%;1500000;Lucas;RJ;PIX
+São Paulo;Site;Pago;590400;147600;81;17/07/2026;Lucas;Audi Q8;SUV;1;820000;10%;738000;Patrícia;RJ;Crédito
+São Paulo;Site;Pendente;684000;266000;82;25/06/2026;Ana;Porsche 911;Esportivo;1;950000;0%;950000;Gustavo;RJ;PIX
+São Paulo;Site;Pendente;1080000;345000;83;24/05/2026;Rafael;BMW X5;SUV;2;750000;5%;1425000;Patrícia;CE;Crédito
+São Paulo;WhatsApp;Pago;540000;135000;84;27/06/2026;Amanda;BMW X5;SUV;1;750000;10%;675000;Patrícia;CE;Crédito
+Fortaleza;Site;Pago;1180800;295200;85;26/06/2026;Amanda;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;RJ;Financiamento
+São Paulo;Site;Pendente;540000;210000;86;21/05/2026;Rafael;BMW X5;SUV;1;750000;0%;750000;Lucas;SP;Crédito
+Rio de Janeiro;WhatsApp;Pendente;1080000;345000;87;27/06/2026;Lucas;BMW X5;SUV;2;750000;5%;1425000;Patrícia;CE;Financiamento
+Fortaleza;WhatsApp;Pendente;1080000;345000;88;19/07/2026;Ana;BMW X5;SUV;2;750000;5%;1425000;Gustavo;CE;Crédito
+Rio de Janeiro;Loja;Pago;540000;210000;89;13/06/2026;Lucas;BMW X5;SUV;1;750000;0%;750000;Lucas;SP;Financiamento
+São Paulo;Loja;Pago;540000;135000;90;29/07/2026;Amanda;BMW X5;SUV;1;750000;10%;675000;Patrícia;CE;Financiamento
+São Paulo;Site;Pago;590400;229600;91;07/06/2026;Amanda;Audi Q8;SUV;1;820000;0%;820000;Lucas;CE;PIX
+Fortaleza;Loja;Pago;1180800;295200;92;30/07/2026;Amanda;Audi Q8;SUV;2;820000;10%;1476000;Patrícia;RJ;PIX
+Rio de Janeiro;Loja;Pendente;1180800;295200;93;29/07/2026;Carlos;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;RJ;Crédito
+Fortaleza;WhatsApp;Pendente;1368000;437000;94;28/06/2026;Maria;Porsche 911;Esportivo;2;950000;5%;1805000;Gustavo;CE;PIX
+São Paulo;Loja;Pago;590400;229600;95;15/05/2026;Rafael;Audi Q8;SUV;1;820000;0%;820000;Gustavo;RJ;PIX
+São Paulo;WhatsApp;Pago;1368000;342000;96;16/05/2026;Rafael;Porsche 911;Esportivo;2;950000;10%;1710000;Patrícia;CE;PIX
+Fortaleza;Loja;Pago;1368000;437000;97;07/06/2026;Amanda;Porsche 911;Esportivo;2;950000;5%;1805000;Lucas;SP;PIX
+Fortaleza;WhatsApp;Pago;1368000;532000;98;05/07/2026;Amanda;Porsche 911;Esportivo;2;950000;0%;1900000;Lucas;SP;PIX
+São Paulo;WhatsApp;Pendente;1180800;459200;99;27/05/2026;João;Audi Q8;SUV;2;820000;0%;1640000;Patrícia;CE;Financiamento
+Fortaleza;Site;Pendente;590400;188600;100;22/05/2026;Ana;Audi Q8;SUV;1;820000;5%;779000;Lucas;RJ;Financiamento
+Fortaleza;Loja;Pago;1368000;342000;101;04/06/2026;João;Porsche 911;Esportivo;2;950000;10%;1710000;Lucas;SP;Crédito
+São Paulo;Loja;Pago;684000;218500;102;13/07/2026;Maria;Porsche 911;Esportivo;1;950000;5%;902500;Lucas;CE;Financiamento
+Fortaleza;WhatsApp;Pendente;540000;210000;103;12/05/2026;Ana;BMW X5;SUV;1;750000;0%;750000;Lucas;SP;PIX
+Fortaleza;Site;Pago;1080000;270000;104;06/05/2026;Amanda;BMW X5;SUV;2;750000;10%;1350000;Lucas;SP;PIX
+São Paulo;Site;Pago;1080000;270000;105;07/06/2026;Fernanda;BMW X5;SUV;2;750000;10%;1350000;Lucas;SP;Crédito
+Rio de Janeiro;Site;Pago;1180800;295200;106;17/07/2026;Amanda;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;SP;Financiamento
+Rio de Janeiro;Loja;Pendente;540000;210000;107;05/06/2026;Amanda;BMW X5;SUV;1;750000;0%;750000;Gustavo;CE;PIX
+Rio de Janeiro;WhatsApp;Pendente;540000;172500;108;31/07/2026;Carlos;BMW X5;SUV;1;750000;5%;712500;Gustavo;CE;Financiamento
+Fortaleza;WhatsApp;Pago;590400;147600;109;31/05/2026;Ana;Audi Q8;SUV;1;820000;10%;738000;Lucas;RJ;Crédito
+São Paulo;Loja;Pago;1180800;459200;110;21/06/2026;Lucas;Audi Q8;SUV;2;820000;0%;1640000;Gustavo;SP;Crédito
+São Paulo;Loja;Pendente;590400;229600;111;24/06/2026;Maria;Audi Q8;SUV;1;820000;0%;820000;Gustavo;RJ;Financiamento
+Fortaleza;Loja;Pendente;684000;218500;112;02/05/2026;Carlos;Porsche 911;Esportivo;1;950000;5%;902500;Lucas;RJ;Financiamento
+Rio de Janeiro;WhatsApp;Pago;684000;171000;113;18/06/2026;Fernanda;Porsche 911;Esportivo;1;950000;10%;855000;Gustavo;SP;Financiamento
+Fortaleza;Loja;Pendente;540000;135000;114;16/07/2026;Fernanda;BMW X5;SUV;1;750000;10%;675000;Gustavo;SP;Financiamento
+Rio de Janeiro;WhatsApp;Pago;684000;266000;115;17/06/2026;João;Porsche 911;Esportivo;1;950000;0%;950000;Lucas;CE;PIX
+São Paulo;Site;Pago;1080000;270000;116;09/06/2026;Lucas;BMW X5;SUV;2;750000;10%;1350000;Lucas;SP;PIX
+São Paulo;Loja;Pendente;540000;135000;117;07/06/2026;Maria;BMW X5;SUV;1;750000;10%;675000;Gustavo;RJ;Crédito
+Rio de Janeiro;WhatsApp;Pendente;1368000;532000;118;10/05/2026;Ana;Porsche 911;Esportivo;2;950000;0%;1900000;Gustavo;CE;Crédito
+Rio de Janeiro;WhatsApp;Pendente;1180800;459200;119;15/07/2026;Amanda;Audi Q8;SUV;2;820000;0%;1640000;Gustavo;RJ;PIX
+São Paulo;Site;Pendente;540000;210000;120;28/05/2026;Fernanda;BMW X5;SUV;1;750000;0%;750000;Lucas;SP;PIX
+Fortaleza;Loja;Pago;1180800;377200;121;18/07/2026;Maria;Audi Q8;SUV;2;820000;5%;1558000;Lucas;RJ;Crédito
+São Paulo;Site;Pendente;684000;218500;122;08/06/2026;Ana;Porsche 911;Esportivo;1;950000;5%;902500;Patrícia;CE;Crédito
+Fortaleza;Loja;Pago;1080000;270000;123;20/06/2026;João;BMW X5;SUV;2;750000;10%;1350000;Patrícia;RJ;PIX
+Fortaleza;WhatsApp;Pendente;540000;210000;124;08/05/2026;Maria;BMW X5;SUV;1;750000;0%;750000;Lucas;RJ;Financiamento
+Rio de Janeiro;WhatsApp;Pago;1368000;342000;125;20/05/2026;Lucas;Porsche 911;Esportivo;2;950000;10%;1710000;Lucas;SP;Financiamento
+Rio de Janeiro;Site;Pago;590400;229600;126;06/05/2026;Amanda;Audi Q8;SUV;1;820000;0%;820000;Gustavo;CE;PIX
+Fortaleza;Site;Pago;1080000;420000;127;08/06/2026;Maria;BMW X5;SUV;2;750000;0%;1500000;Gustavo;SP;Financiamento
+Fortaleza;Loja;Pendente;1180800;295200;128;07/05/2026;João;Audi Q8;SUV;2;820000;10%;1476000;Patrícia;CE;Financiamento
+Rio de Janeiro;WhatsApp;Pendente;1368000;437000;129;08/06/2026;Fernanda;Porsche 911;Esportivo;2;950000;5%;1805000;Patrícia;RJ;Crédito
+Fortaleza;WhatsApp;Pendente;1368000;437000;130;04/05/2026;Ana;Porsche 911;Esportivo;2;950000;5%;1805000;Gustavo;CE;PIX
+Fortaleza;WhatsApp;Pendente;1180800;295200;131;09/05/2026;João;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;CE;Financiamento
+Rio de Janeiro;Site;Pago;1180800;295200;132;20/05/2026;Rafael;Audi Q8;SUV;2;820000;10%;1476000;Patrícia;CE;PIX
+Fortaleza;Site;Pendente;1180800;459200;133;28/07/2026;Ana;Audi Q8;SUV;2;820000;0%;1640000;Patrícia;SP;PIX
+Rio de Janeiro;WhatsApp;Pendente;684000;171000;134;28/07/2026;Amanda;Porsche 911;Esportivo;1;950000;10%;855000;Lucas;SP;Financiamento
+São Paulo;Loja;Pago;590400;147600;135;28/05/2026;João;Audi Q8;SUV;1;820000;10%;738000;Patrícia;CE;PIX
+São Paulo;Site;Pendente;1080000;270000;136;30/06/2026;Fernanda;BMW X5;SUV;2;750000;10%;1350000;Patrícia;SP;PIX
+São Paulo;Loja;Pendente;1368000;532000;137;08/05/2026;Amanda;Porsche 911;Esportivo;2;950000;0%;1900000;Gustavo;CE;Crédito
+Fortaleza;Loja;Pendente;590400;147600;138;13/06/2026;João;Audi Q8;SUV;1;820000;10%;738000;Patrícia;SP;Financiamento
+São Paulo;Site;Pago;540000;210000;139;09/05/2026;Fernanda;BMW X5;SUV;1;750000;0%;750000;Gustavo;RJ;Financiamento
+Fortaleza;WhatsApp;Pendente;1368000;342000;140;28/06/2026;Ana;Porsche 911;Esportivo;2;950000;10%;1710000;Lucas;RJ;Crédito
+Rio de Janeiro;Loja;Pendente;590400;188600;141;28/05/2026;Amanda;Audi Q8;SUV;1;820000;5%;779000;Gustavo;SP;Financiamento
+São Paulo;Site;Pago;1180800;377200;142;16/07/2026;Ana;Audi Q8;SUV;2;820000;5%;1558000;Gustavo;SP;Crédito
+Fortaleza;Loja;Pago;1368000;437000;143;28/07/2026;Fernanda;Porsche 911;Esportivo;2;950000;5%;1805000;Gustavo;RJ;PIX
+São Paulo;WhatsApp;Pago;590400;229600;144;25/06/2026;Maria;Audi Q8;SUV;1;820000;0%;820000;Patrícia;SP;Crédito
+São Paulo;Site;Pendente;590400;188600;145;25/07/2026;Maria;Audi Q8;SUV;1;820000;5%;779000;Lucas;RJ;Financiamento
+São Paulo;WhatsApp;Pago;590400;147600;146;05/07/2026;Rafael;Audi Q8;SUV;1;820000;10%;738000;Lucas;CE;PIX
+São Paulo;Site;Pendente;1368000;532000;147;30/05/2026;Amanda;Porsche 911;Esportivo;2;950000;0%;1900000;Gustavo;CE;Crédito
+Fortaleza;Site;Pendente;540000;172500;148;24/05/2026;João;BMW X5;SUV;1;750000;5%;712500;Patrícia;CE;Financiamento
+Fortaleza;Site;Pendente;1080000;420000;149;10/05/2026;Amanda;BMW X5;SUV;2;750000;0%;1500000;Gustavo;RJ;PIX
+Fortaleza;Site;Pago;590400;188600;150;10/06/2026;João;Audi Q8;SUV;1;820000;5%;779000;Lucas;SP;Crédito
+São Paulo;Site;Pago;1080000;345000;151;11/07/2026;Rafael;BMW X5;SUV;2;750000;5%;1425000;Patrícia;CE;Crédito
+Rio de Janeiro;Site;Pago;1368000;437000;152;11/06/2026;Lucas;Porsche 911;Esportivo;2;950000;5%;1805000;Gustavo;RJ;PIX
+São Paulo;Site;Pendente;590400;229600;153;03/05/2026;Maria;Audi Q8;SUV;1;820000;0%;820000;Gustavo;SP;PIX
+São Paulo;WhatsApp;Pendente;540000;172500;154;09/05/2026;Fernanda;BMW X5;SUV;1;750000;5%;712500;Patrícia;CE;Crédito
+São Paulo;Loja;Pendente;1180800;295200;155;25/07/2026;Fernanda;Audi Q8;SUV;2;820000;10%;1476000;Lucas;CE;Crédito
+São Paulo;Loja;Pendente;1368000;437000;156;26/05/2026;Amanda;Porsche 911;Esportivo;2;950000;5%;1805000;Patrícia;CE;Crédito
+Fortaleza;WhatsApp;Pendente;540000;210000;157;26/05/2026;Ana;BMW X5;SUV;1;750000;0%;750000;Lucas;RJ;Crédito
+Fortaleza;Site;Pago;1080000;345000;158;07/07/2026;Carlos;BMW X5;SUV;2;750000;5%;1425000;Patrícia;CE;Financiamento
+Rio de Janeiro;Site;Pago;590400;188600;159;12/07/2026;Maria;Audi Q8;SUV;1;820000;5%;779000;Lucas;RJ;Financiamento
+São Paulo;WhatsApp;Pendente;1080000;420000;160;22/05/2026;Ana;BMW X5;SUV;2;750000;0%;1500000;Lucas;RJ;Financiamento
+Rio de Janeiro;Loja;Pago;1080000;345000;161;11/07/2026;João;BMW X5;SUV;2;750000;5%;1425000;Gustavo;RJ;PIX
+São Paulo;Site;Pendente;1368000;342000;162;11/07/2026;Carlos;Porsche 911;Esportivo;2;950000;10%;1710000;Lucas;CE;Crédito
+São Paulo;Loja;Pago;1368000;437000;163;28/07/2026;Maria;Porsche 911;Esportivo;2;950000;5%;1805000;Lucas;CE;Financiamento
+Rio de Janeiro;Site;Pendente;1080000;420000;164;12/07/2026;João;BMW X5;SUV;2;750000;0%;1500000;Patrícia;RJ;PIX
+Rio de Janeiro;WhatsApp;Pendente;1080000;345000;165;12/06/2026;João;BMW X5;SUV;2;750000;5%;1425000;Lucas;CE;Crédito
+Fortaleza;Site;Pago;1180800;295200;166;29/06/2026;Lucas;Audi Q8;SUV;2;820000;10%;1476000;Lucas;SP;Crédito
+São Paulo;Loja;Pendente;1368000;342000;167;17/05/2026;João;Porsche 911;Esportivo;2;950000;10%;1710000;Gustavo;CE;PIX
+Fortaleza;WhatsApp;Pendente;1368000;532000;168;29/06/2026;Lucas;Porsche 911;Esportivo;2;950000;0%;1900000;Gustavo;CE;PIX
+Rio de Janeiro;Site;Pago;1080000;345000;169;15/05/2026;Carlos;BMW X5;SUV;2;750000;5%;1425000;Lucas;SP;PIX
+Fortaleza;Site;Pago;684000;266000;170;09/07/2026;João;Porsche 911;Esportivo;1;950000;0%;950000;Lucas;RJ;PIX
+São Paulo;WhatsApp;Pendente;590400;229600;171;23/05/2026;Maria;Audi Q8;SUV;1;820000;0%;820000;Lucas;SP;Financiamento
+São Paulo;Site;Pago;684000;266000;172;01/06/2026;Rafael;Porsche 911;Esportivo;1;950000;0%;950000;Lucas;SP;PIX
+Rio de Janeiro;WhatsApp;Pendente;684000;266000;173;11/05/2026;Rafael;Porsche 911;Esportivo;1;950000;0%;950000;Lucas;CE;PIX
+São Paulo;Site;Pendente;1368000;342000;174;11/06/2026;João;Porsche 911;Esportivo;2;950000;10%;1710000;Gustavo;SP;PIX
+Rio de Janeiro;Loja;Pago;684000;171000;175;02/07/2026;Carlos;Porsche 911;Esportivo;1;950000;10%;855000;Patrícia;CE;PIX
+Fortaleza;Loja;Pago;1180800;377200;176;09/05/2026;Lucas;Audi Q8;SUV;2;820000;5%;1558000;Gustavo;RJ;Financiamento
+Rio de Janeiro;WhatsApp;Pago;590400;188600;177;30/07/2026;Amanda;Audi Q8;SUV;1;820000;5%;779000;Gustavo;CE;Crédito
+Rio de Janeiro;WhatsApp;Pago;540000;210000;178;02/05/2026;Rafael;BMW X5;SUV;1;750000;0%;750000;Gustavo;CE;Crédito
+Rio de Janeiro;WhatsApp;Pago;1180800;459200;179;11/05/2026;Amanda;Audi Q8;SUV;2;820000;0%;1640000;Lucas;SP;Crédito
+Fortaleza;Site;Pendente;1180800;377200;180;30/06/2026;Lucas;Audi Q8;SUV;2;820000;5%;1558000;Lucas;RJ;Financiamento
+Rio de Janeiro;Loja;Pendente;1180800;295200;181;26/06/2026;João;Audi Q8;SUV;2;820000;10%;1476000;Lucas;CE;PIX
+Fortaleza;Site;Pago;1368000;532000;182;22/07/2026;Fernanda;Porsche 911;Esportivo;2;950000;0%;1900000;Patrícia;CE;Crédito
+São Paulo;Loja;Pendente;684000;218500;183;04/07/2026;João;Porsche 911;Esportivo;1;950000;5%;902500;Patrícia;RJ;PIX
+Rio de Janeiro;Loja;Pendente;1180800;459200;184;19/06/2026;Rafael;Audi Q8;SUV;2;820000;0%;1640000;Patrícia;RJ;Crédito
+Rio de Janeiro;Site;Pago;540000;135000;185;22/05/2026;Fernanda;BMW X5;SUV;1;750000;10%;675000;Lucas;RJ;Financiamento
+São Paulo;WhatsApp;Pendente;1368000;342000;186;30/07/2026;Amanda;Porsche 911;Esportivo;2;950000;10%;1710000;Patrícia;SP;Financiamento
+São Paulo;Site;Pendente;1180800;295200;187;13/07/2026;João;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;RJ;Financiamento
+Rio de Janeiro;Site;Pendente;1368000;437000;188;20/06/2026;João;Porsche 911;Esportivo;2;950000;5%;1805000;Gustavo;RJ;Financiamento
+São Paulo;Loja;Pago;1180800;295200;189;18/06/2026;Ana;Audi Q8;SUV;2;820000;10%;1476000;Lucas;SP;Financiamento
+São Paulo;WhatsApp;Pendente;1180800;295200;190;28/06/2026;Fernanda;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;SP;Financiamento
+Rio de Janeiro;WhatsApp;Pendente;540000;210000;191;27/05/2026;Ana;BMW X5;SUV;1;750000;0%;750000;Gustavo;CE;Financiamento
+Fortaleza;WhatsApp;Pago;540000;210000;192;19/05/2026;Carlos;BMW X5;SUV;1;750000;0%;750000;Lucas;CE;PIX
+São Paulo;Site;Pago;1080000;345000;193;22/07/2026;Maria;BMW X5;SUV;2;750000;5%;1425000;Patrícia;SP;Financiamento
+Fortaleza;WhatsApp;Pago;1080000;345000;194;22/07/2026;Rafael;BMW X5;SUV;2;750000;5%;1425000;Patrícia;RJ;Financiamento
+Rio de Janeiro;Loja;Pago;684000;266000;195;10/07/2026;Maria;Porsche 911;Esportivo;1;950000;0%;950000;Patrícia;RJ;Crédito
+Fortaleza;WhatsApp;Pago;684000;171000;196;06/07/2026;Fernanda;Porsche 911;Esportivo;1;950000;10%;855000;Gustavo;CE;Crédito
+São Paulo;Loja;Pago;1368000;437000;197;02/05/2026;João;Porsche 911;Esportivo;2;950000;5%;1805000;Lucas;RJ;Financiamento
+Rio de Janeiro;Loja;Pendente;590400;147600;198;07/05/2026;João;Audi Q8;SUV;1;820000;10%;738000;Gustavo;RJ;Financiamento
+São Paulo;WhatsApp;Pago;1180800;459200;199;27/05/2026;Maria;Audi Q8;SUV;2;820000;0%;1640000;Lucas;RJ;PIX
+Rio de Janeiro;WhatsApp;Pendente;1180800;377200;200;29/06/2026;Carlos;Audi Q8;SUV;2;820000;5%;1558000;Patrícia;RJ;Crédito
+São Paulo;Loja;Pendente;540000;210000;201;13/05/2026;Carlos;BMW X5;SUV;1;750000;0%;750000;Gustavo;RJ;PIX
+São Paulo;Loja;Pendente;590400;229600;202;07/05/2026;Carlos;Audi Q8;SUV;1;820000;0%;820000;Patrícia;SP;Financiamento
+Rio de Janeiro;WhatsApp;Pago;684000;171000;203;23/05/2026;João;Porsche 911;Esportivo;1;950000;10%;855000;Patrícia;SP;PIX
+Rio de Janeiro;Site;Pendente;684000;218500;204;22/05/2026;Amanda;Porsche 911;Esportivo;1;950000;5%;902500;Lucas;CE;PIX
+Fortaleza;WhatsApp;Pago;1368000;437000;205;24/07/2026;Rafael;Porsche 911;Esportivo;2;950000;5%;1805000;Patrícia;RJ;Financiamento
+Rio de Janeiro;Loja;Pendente;1080000;270000;206;26/05/2026;João;BMW X5;SUV;2;750000;10%;1350000;Lucas;RJ;PIX
+São Paulo;Site;Pendente;590400;229600;207;03/05/2026;Fernanda;Audi Q8;SUV;1;820000;0%;820000;Gustavo;RJ;Crédito
+Rio de Janeiro;Loja;Pago;1180800;295200;208;18/05/2026;João;Audi Q8;SUV;2;820000;10%;1476000;Gustavo;CE;Financiamento
+São Paulo;WhatsApp;Pago;1368000;532000;209;27/05/2026;João;Porsche 911;Esportivo;2;950000;0%;1900000;Patrícia;SP;PIX
+Fortaleza;WhatsApp;Pago;684000;171000;210;15/05/2026;Rafael;Porsche 911;Esportivo;1;950000;10%;855000;Lucas;CE;Financiamento
